@@ -1,0 +1,245 @@
+/* ================================================
+   Estilos gerais do sistema CRUD de Usuários
+   ================================================ */
+
+/* Reset básico e fonte padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* Contêiner central que limita a largura do conteúdo */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Título da página */
+h1 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+/* ================================================
+   Botões
+   ================================================ */
+
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+    border: none;
+    margin: 3px 2px;
+    transition: opacity 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* Botão de adicionar novo */
+.btn-novo {
+    background-color: #27ae60;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Botão de editar */
+.btn-editar {
+    background-color: #f39c12;
+    color: #fff;
+}
+
+/* Botão de excluir */
+.btn-excluir {
+    background-color: #e74c3c;
+    color: #fff;
+}
+
+/* Botão de salvar no formulário */
+.btn-salvar {
+    background-color: #3498db;
+    color: #fff;
+    padding: 10px 24px;
+    font-size: 15px;
+}
+
+/* Botão de voltar */
+.btn-voltar {
+    background-color: #95a5a6;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* ================================================
+   Tabela de listagem
+   ================================================ */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table thead {
+    background-color: #3498db;
+    color: #fff;
+}
+
+table th,
+table td {
+    padding: 11px 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Linhas alternadas para facilitar a leitura */
+table tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+table tbody tr:hover {
+    background-color: #eaf4ff;
+}
+
+/* Mensagem quando não há dados */
+.sem-dados {
+    text-align: center;
+    color: #888;
+    padding: 20px;
+}
+
+/* ================================================
+   Badges de tipo de usuário
+   ================================================ */
+
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Badge verde para usuário comum */
+.badge.usuario {
+    background-color: #d5f5e3;
+    color: #1e8449;
+}
+
+/* Badge azul para administrador */
+.badge.admin {
+    background-color: #d6eaf8;
+    color: #1a5276;
+}
+
+/* ================================================
+   Alertas (sucesso e erro)
+   ================================================ */
+
+.alerta {
+    padding: 12px 16px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Mensagem de sucesso */
+.alerta.sucesso {
+    background-color: #d5f5e3;
+    color: #1e8449;
+    border-left: 4px solid #27ae60;
+}
+
+/* Mensagem de erro */
+.alerta.erro {
+    background-color: #fdedec;
+    color: #c0392b;
+    border-left: 4px solid #e74c3c;
+}
+
+/* ================================================
+   Formulário
+   ================================================ */
+
+/* Grupo de campo (label + input) */
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Estilo unificado para inputs, select */
+.campo input[type="text"],
+.campo input[type="email"],
+.campo input[type="password"],
+.campo select {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+/* Destaca o campo em foco */
+.campo input:focus,
+.campo select:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 4px rgba(52, 152, 219, 0.3);
+}
+
+/* Texto de ajuda abaixo do campo */
+.campo small {
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #888;
+}
+
+/* ================================================
+   Responsivo para telas menores
+   ================================================ */
+
+@media (max-width: 600px) {
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    table th,
+    table td {
+        font-size: 13px;
+        padding: 8px 6px;
+    }
+
+    .btn {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+}
