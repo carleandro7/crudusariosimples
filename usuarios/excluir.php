@@ -3,6 +3,9 @@
 // excluir.php - Remove um usuário do banco (DELETE)
 // ================================================
 
+// Verifica autenticação
+require_once '../includes/session.php';
+
 // Inclui a conexão com o banco de dados
 require_once '../config/database.php';
 

@@ -3,6 +3,9 @@
 // editar.php - Formulário e processamento de edição (UPDATE)
 // ================================================
 
+// Verifica autenticação
+require_once '../includes/session.php';
+
 // Inclui a conexão com o banco de dados
 require_once '../config/database.php';
 
@@ -102,6 +105,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link rel="stylesheet" href="../asstes/css/style.css">
 </head>
 <body>
+
+<?php require_once '../includes/menu.php'; ?>
 
 <div class="container">
 

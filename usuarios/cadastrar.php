@@ -3,6 +3,9 @@
 // cadastrar.php - Formulário e processamento do cadastro (CREATE)
 // ================================================
 
+// Verifica autenticação antes de qualquer coisa
+require_once '../includes/session.php';
+
 // Inclui a conexão com o banco de dados
 require_once '../config/database.php';
 
@@ -65,6 +68,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link rel="stylesheet" href="../asstes/css/style.css">
 </head>
 <body>
+
+<?php require_once '../includes/menu.php'; ?>
 
 <div class="container">
 

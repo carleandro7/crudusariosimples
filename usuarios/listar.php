@@ -3,6 +3,9 @@
 // listar.php - Lista todos os usuários (READ)
 // ================================================
 
+// Verifica autenticação antes de qualquer coisa
+require_once '../includes/session.php';
+
 // Inclui o arquivo de conexão com o banco
 require_once '../config/database.php';
 
@@ -21,6 +24,8 @@ $resultado = $conexao->query(
     <link rel="stylesheet" href="../asstes/css/style.css">
 </head>
 <body>
+
+<?php require_once '../includes/menu.php'; ?>
 
 <div class="container">
 
